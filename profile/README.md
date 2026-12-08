@@ -10,7 +10,8 @@ We publish machine-readable sealing standards tables, zero-dependency SI enginee
 
 | Repository | Scope | License |
 |---|---|---|
-| [`oxxring/oxxring-oring-engineering-specs`](https://github.com/oxxring/oxxring-oring-engineering-specs) | Machine-readable **394 SAE AS568** & **ISO 3601** metric O-ring dimensional datasets (`CSV` / `JSON`), generic elastomer screening reference (`NBR`, `EPDM`, `FKM`, `VMQ`, `FFKM`), and a verified Python 3 SI gland-fill calculator | MIT |
+| [`oxxring/oxxring-oring-engineering-specs`](https://github.com/oxxring/oxxring-oring-engineering-specs) | Machine-readable **394 SAE AS568** & **ISO 3601** metric datasets (`CSV`/`JSON`), MLCommons Croissant 1.0, Zenodo DOI metadata, SI gland-fill, **ISO 3601-1 Class B tolerance & stack-up**, **dovetail groove**, and **AS568/metric cross-reference** calculators (`v1.2.0`) | MIT |
+| [`oxxring/oxxring.github.io`](https://oxxring.github.io/) | Zero-rate-limit static open sealing engineering portal (`https://oxxring.github.io/`), `llms.txt`, and live browser-based AS568 & ISO 3601-1 Class B reference tools | MIT |
 
 ---
 
