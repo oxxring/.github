@@ -1,5 +1,7 @@
 # OXXRING — Industrial O-Ring & Sealing Engineering
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25010078.svg)](https://doi.org/10.5281/zenodo.25010078)
+
 Official open-source engineering organization of **[OXXRING](https://oxxring.com/)** (`SICHUANGDA TECHNOLOGY LIMITED`, Hong Kong).
 
 We publish machine-readable sealing standards tables, zero-dependency SI engineering calculators, and transparent elastomer screening references for mechanical designers, maintenance engineers, and OEM sourcing teams.
@@ -10,7 +12,7 @@ We publish machine-readable sealing standards tables, zero-dependency SI enginee
 
 | Repository | Scope | License |
 |---|---|---|
-| [`oxxring/oxxring-oring-engineering-specs`](https://github.com/oxxring/oxxring-oring-engineering-specs) | Machine-readable **394 SAE AS568** & **ISO 3601** metric datasets (`CSV`/`JSON`), MLCommons Croissant 1.0, Zenodo DOI metadata, SI gland-fill, **ISO 3601-1 Class B tolerance & stack-up**, **dovetail groove**, and **AS568/metric cross-reference** calculators (`v1.2.0`) | MIT |
+| [`oxxring/oxxring-oring-engineering-specs`](https://github.com/oxxring/oxxring-oring-engineering-specs) | Machine-readable **394 SAE AS568** & **ISO 3601** metric datasets (`CSV`/`JSON`), MLCommons Croissant 1.0, permanent CERN Zenodo DOI ([`10.5281/zenodo.25010078`](https://doi.org/10.5281/zenodo.25010078)), SI gland-fill, **ISO 3601-1 Class B tolerance & stack-up**, **dovetail groove**, and **AS568/metric cross-reference** calculators (`v1.2.1`) | MIT |
 | [`oxxring/oxxring.github.io`](https://oxxring.github.io/) | Zero-rate-limit static open sealing engineering portal (`https://oxxring.github.io/`), `llms.txt`, and live browser-based AS568 & ISO 3601-1 Class B reference tools | MIT |
 
 ---
